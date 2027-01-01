@@ -1,7 +1,7 @@
 {
   "name": "tutorloop_backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "Express 5 + Mongoose API serving the TutorLoop landing page.",
   "main": "index.js",
   "scripts": {
     "dev": "node --watch index.js",
@@ -17,5 +17,13 @@
     "express": "^5.3.0",
     "mongodb-memory-server": "^12.1.0",
     "mongoose": "^9.13.6"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mashukurmanilk/tutorloop_backend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mashukurmanilk/tutorloop_backend/issues"
+  },
+  "homepage": "https://github.com/mashukurmanilk/tutorloop_backend#readme"
 }
